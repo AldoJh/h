@@ -139,7 +139,8 @@ body {
 .baloons img {
   display: inline-block;
   position: absolute;
-  max-width: 90px;
+  width: 140px;
+  max-width: 35vw;
   height: auto;
 }
 
@@ -250,7 +251,8 @@ body {
   }
 
   .baloons img {
-    max-width: 60px;
+    width: 115px;
+    max-width: 32vw;
   }
 }
 
@@ -313,5 +315,10 @@ body {
 
   .nine p {
     font-size: 1.05rem;
+  }
+
+  .baloons img {
+    width: 100px;
+    max-width: 30vw;
   }
 }
